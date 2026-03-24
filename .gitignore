@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sample-output*/
+sample-script.txt
+broll-output/
+downloads/

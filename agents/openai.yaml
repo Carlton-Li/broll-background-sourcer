@@ -1,0 +1,4 @@
+interface:
+  display_name: "B-Roll Background Sourcer"
+  short_description: "Turn text into searchable b-roll leads"
+  default_prompt: "Use $broll-background-sourcer to turn this script into ranked background video search results."
